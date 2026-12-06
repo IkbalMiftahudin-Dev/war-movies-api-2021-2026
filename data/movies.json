@@ -1,0 +1,852 @@
+﻿[
+    {
+        "id":  1,
+        "title":  "The Battle at Lake Changjin",
+        "wiki_title":  "The Battle at Lake Changjin",
+        "year":  2021,
+        "genre":  "War",
+        "subgenre":  "Historical War",
+        "country":  "China",
+        "synopsis":  "The Battle at Lake Changjin (Chinese: 长津湖) is a 2021 Chinese war drama film produced and directed by Chen Kaige, Tsui Hark and Dante Lam, written by Lan Xiaolong and Huang Jianxin, and starring Wu Jing and Jackson Yee. It was commissioned by the Central Propaganda Department of the Chinese Communist Party as part of the Party\u0027s 100th anniversary celebrations. The film depicts the story of the North Korea-allied Chinese People\u0027s Volunteer Army, forcing U.S. forces to withdraw in a fictionalized retelling of the Battle of the Chosin Reservoir during the Korean War.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/The_Battle_at_Lake_Changjin",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=The%20Battle%20at%20Lake%20Changjin",
+                        "imdb_search":  "https://www.imdb.com/find/?q=The%20Battle%20at%20Lake%20Changjin"
+                    },
+        "api_endpoint":  "/api.php?id=1"
+    },
+    {
+        "id":  2,
+        "title":  "Shershaah",
+        "wiki_title":  "Shershaah",
+        "year":  2021,
+        "genre":  "War",
+        "subgenre":  "Biographical War",
+        "country":  "India",
+        "synopsis":  "Shershaah (transl. Lion-king) is a 2021 Indian Hindi-language biographical war drama film based on the life of Vikram Batra, martyred in action in the Kargil War, directed by Vishnuvardhan in his Hindi film debut and written by Sandeep Shrivastava. The film was produced by Dharma Productions and Kaash Entertainment, with Hiroo Yash Johar, Karan Johar, Apoorva Mehta, Shabbir Boxwala, Ajay Shah and Himanshu Gandhi serving as producers. Sidharth Malhotra stars in a dual role as Vikram Batra and Vishal Batra, with Kiara Advani as his girlfriend Dimple Cheema.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Shershaah",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Shershaah",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Shershaah"
+                    },
+        "api_endpoint":  "/api.php?id=2"
+    },
+    {
+        "id":  3,
+        "title":  "The War Below",
+        "wiki_title":  "The War Below",
+        "year":  2021,
+        "genre":  "War",
+        "subgenre":  "World War I Drama",
+        "country":  "United Kingdom",
+        "synopsis":  "The War Below is a 2021 British war film directed by J.P. Watts, in his directorial debut, and written by Watts and Thomas Woods. It was released in the United Kingdom on 10 September 2021. The film is also distributed in Germany, France, Greece, Australia, the Middle East, South Korea and Japan.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/The_War_Below",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=The%20War%20Below",
+                        "imdb_search":  "https://www.imdb.com/find/?q=The%20War%20Below"
+                    },
+        "api_endpoint":  "/api.php?id=3"
+    },
+    {
+        "id":  4,
+        "title":  "Railway Heroes",
+        "wiki_title":  "Railway Heroes",
+        "year":  2021,
+        "genre":  "War",
+        "subgenre":  "Action War",
+        "country":  "China",
+        "synopsis":  "Railway Heroes (Chinese: 铁道英雄) is a Chinese war film directed by Yang Feng and starring Zhang Hanyu, Fan Wei, Vision Wei, Zhou Ye, and Yu Haoming. The film follows the story of an anti-Japanese underground army Communist Party in Shandong during the Second Sino-Japanese War. The film premiered in China on 19 November 2021.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Railway_Heroes",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Railway%20Heroes",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Railway%20Heroes"
+                    },
+        "api_endpoint":  "/api.php?id=4"
+    },
+    {
+        "id":  5,
+        "title":  "Cliff Walkers",
+        "wiki_title":  "Cliff Walkers",
+        "year":  2021,
+        "genre":  "War",
+        "subgenre":  "Spy War Drama",
+        "country":  "China",
+        "synopsis":  "Cliff Walkers (Chinese: 悬崖之上), previously titled Impasse in English, is a 2021 Chinese spy thriller film directed by Zhang Yimou and written by Quan Yongxian. It is set in the Imperial Japanese puppet state of Manchukuo in the 1930s before World War II erupts. It was selected as the Chinese entry for the Best International Feature Film at the 94th Academy Awards.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Cliff_Walkers",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Cliff%20Walkers",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Cliff%20Walkers"
+                    },
+        "api_endpoint":  "/api.php?id=5"
+    },
+    {
+        "id":  6,
+        "title":  "Sardar Udham",
+        "wiki_title":  "Sardar Udham",
+        "year":  2021,
+        "genre":  "War",
+        "subgenre":  "Biographical Historical Drama",
+        "country":  "India",
+        "synopsis":  "Sardar Udham is a 2021 Indian Hindi-language epic biographical historical drama film directed by Shoojit Sircar, and produced by Rising Sun Films in collaboration with Kino Works. The screenplay is written by Shubhendu Bhattacharya and Ritesh Shah, with Bhattacharya also writing the story based on team research, and Shah also writing the dialogues, while playing a supporting role. Based on the life of Udham Singh, who assassinated Michael O\u0027Dwyer in London to avenge the 1919 Jallianwala Bagh massacre in Amritsar, the film starred Vicky Kaushal in the title role, along with Shaun Scott, Stephen Hogan, Amol Parashar, Banita Sandhu and Kirsty Averton in supporting roles.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Sardar_Udham",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Sardar%20Udham",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Sardar%20Udham"
+                    },
+        "api_endpoint":  "/api.php?id=6"
+    },
+    {
+        "id":  7,
+        "title":  "Bhuj: The Pride of India",
+        "wiki_title":  "Bhuj: The Pride of India",
+        "year":  2021,
+        "genre":  "War",
+        "subgenre":  "War Action",
+        "country":  "India",
+        "synopsis":  "Bhuj: The Pride of India is a 2021 Indian Hindi-language war film directed by Abhishek Dudhaiya. Set during the Indo-Pakistani War of 1971, it follows Indian Air Force Squadron Leader Vijay Karnik — then in-charge of the Bhuj Air Force Base who, with the help of 300 local women of Madhapar Village, reconstructed the damaged landing strip in 72 hours. The film features Ajay Devgn as Karnik, alongside Sanjay Dutt, Sonakshi Sinha, Nora Fatehi, Sharad Kelkar, Ammy Virk and Ihana Dhillon.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Bhuj:_The_Pride_of_India",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Bhuj%3A%20The%20Pride%20of%20India",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Bhuj%3A%20The%20Pride%20of%20India"
+                    },
+        "api_endpoint":  "/api.php?id=7"
+    },
+    {
+        "id":  8,
+        "title":  "The Shadow in My Eye",
+        "wiki_title":  "The Shadow in My Eye",
+        "year":  2021,
+        "genre":  "War",
+        "subgenre":  "World War II Drama",
+        "country":  "Denmark",
+        "synopsis":  "The Shadow in My Eye (Danish: Skyggen i mit øje), also known as The Bombardment, is a 2021 Danish war drama film written and directed by Ole Bornedal. The film deals with, among other things, Operation Carthage carried out by the Royal Air Force (RAF) in Copenhagen, Denmark during the Second World War, where one of the planes crashed near Institut Jeanne d\u0027Arc, causing the school to be misidentified as the target and also bombed.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/The_Shadow_in_My_Eye",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=The%20Shadow%20in%20My%20Eye",
+                        "imdb_search":  "https://www.imdb.com/find/?q=The%20Shadow%20in%20My%20Eye"
+                    },
+        "api_endpoint":  "/api.php?id=8"
+    },
+    {
+        "id":  9,
+        "title":  "All Quiet on the Western Front",
+        "wiki_title":  "All Quiet on the Western Front (2022 film)",
+        "year":  2022,
+        "genre":  "War",
+        "subgenre":  "World War I Anti-War",
+        "country":  "Germany",
+        "synopsis":  "All Quiet on the Western Front (German: Im Westen nichts Neues, lit. \u0027Nothing New in the West\u0027) is a 2022 German epic anti-war film based on the 1929 novel of the same name by Erich Maria Remarque. It is the third film adaptation of the book, after the 1930 and 1979 versions. Co-written, directed and co-produced by Edward Berger, it stars Felix Kammerer, Albrecht Schuch, Daniel Brühl, Sebastian Hülk, Aaron Hilmer, Edin Hasanovic, and Devid Striesow.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/All_Quiet_on_the_Western_Front_(2022_film)",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=All%20Quiet%20on%20the%20Western%20Front",
+                        "imdb_search":  "https://www.imdb.com/find/?q=All%20Quiet%20on%20the%20Western%20Front"
+                    },
+        "api_endpoint":  "/api.php?id=9"
+    },
+    {
+        "id":  10,
+        "title":  "The Battle at Lake Changjin II",
+        "wiki_title":  "The Battle at Lake Changjin II",
+        "year":  2022,
+        "genre":  "War",
+        "subgenre":  "Historical War",
+        "country":  "China",
+        "synopsis":  "The Battle at Lake Changjin II, also released as The Battle at Water Gate Bridge, is a 2022 war drama film co-produced and co-directed by Chen Kaige, Tsui Hark and Dante Lam, written by Lan Xiaolong and Huang Jianxin, and starring Wu Jing and Jackson Yee. It was produced by the Bona Film Group in light of the 100th anniversary of the Chinese Communist Party. The film is the sequel to The Battle at Lake Changjin (2021).",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/The_Battle_at_Lake_Changjin_II",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=The%20Battle%20at%20Lake%20Changjin%20II",
+                        "imdb_search":  "https://www.imdb.com/find/?q=The%20Battle%20at%20Lake%20Changjin%20II"
+                    },
+        "api_endpoint":  "/api.php?id=10"
+    },
+    {
+        "id":  11,
+        "title":  "Black Crab",
+        "wiki_title":  "Black Crab (film)",
+        "year":  2022,
+        "genre":  "War",
+        "subgenre":  "Action Thriller War",
+        "country":  "Sweden",
+        "synopsis":  "Black Crab (Swedish: Svart Krabba) is a 2022 Swedish action thriller film directed by Adam Berg. Based on the 2002 novel Svart krabba by Jerker Virdborg, the screenplay was written by Berg and Pelle Rådström. The film stars Noomi Rapace as Caroline Edh, a speed skater who is conscripted to join a team of soldiers for a dangerous mission to skate across sea ice behind enemy lines.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Black_Crab_(film)",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Black%20Crab",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Black%20Crab"
+                    },
+        "api_endpoint":  "/api.php?id=11"
+    },
+    {
+        "id":  12,
+        "title":  "Hansan: Rising Dragon",
+        "wiki_title":  "Hansan: Rising Dragon",
+        "year":  2022,
+        "genre":  "War",
+        "subgenre":  "Naval Historical War",
+        "country":  "South Korea",
+        "synopsis":  "Hansan: Rising Dragon (Korean: 한산: 용의 출현) is a 2022 South Korean historical war action film directed by Kim Han-min. The sequel to 2014\u0027s The Admiral: Roaring Currents, the film is the second installment in the Yi Sun-sin trilogy. It stars an ensemble cast led by Park Hae-il as the Korean naval commander Yi Sun-sin.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Hansan:_Rising_Dragon",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Hansan%3A%20Rising%20Dragon",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Hansan%3A%20Rising%20Dragon"
+                    },
+        "api_endpoint":  "/api.php?id=12"
+    },
+    {
+        "id":  13,
+        "title":  "Operation Seawolf",
+        "wiki_title":  "Operation Seawolf",
+        "year":  2022,
+        "genre":  "War",
+        "subgenre":  "World War II Submarine Action",
+        "country":  "United States",
+        "synopsis":  "Operation Seawolf is a 2022 German war film, about a German commander of a World War II German U-boat.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Operation_Seawolf",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Operation%20Seawolf",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Operation%20Seawolf"
+                    },
+        "api_endpoint":  "/api.php?id=13"
+    },
+    {
+        "id":  14,
+        "title":  "Narvik",
+        "wiki_title":  "Narvik (film)",
+        "year":  2022,
+        "genre":  "War",
+        "subgenre":  "World War II Drama",
+        "country":  "Norway",
+        "synopsis":  "Narvik (Norwegian: Kampen om Narvik lit. \u0027The Battle for Narvik\u0027) is a Norwegian historical film depicting the Battles of Narvik from 9 April to 8 June 1940. Directed by Erik Skjoldbjærg and made by Nordisk Film, it stars Kristine Hartgen, Carl Martin Eggesbø, Cristoph Gelfert Mathiesen and Henrik Mestad. The film premiered in Norway in December 2022 and was released worldwide (except in Norway) on Netflix in January 2023.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Narvik_(film)",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Narvik",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Narvik"
+                    },
+        "api_endpoint":  "/api.php?id=14"
+    },
+    {
+        "id":  15,
+        "title":  "Father \u0026 Soldier",
+        "wiki_title":  "Father \u0026 Soldier",
+        "year":  2022,
+        "genre":  "War",
+        "subgenre":  "World War I Drama",
+        "country":  "France / Senegal",
+        "synopsis":  "Father \u0026 Soldier (French: Tirailleurs, meaning \"skirmishers\" or \"riflemen\") is a 2022  war-drama film directed and co-written by Mathieu Vadepied, starring Omar Sy, Alassane Diong, and Jonas Bloquet. A French-Senegalese production, its producers included Omar Sy and Bruno Nahon. The film opened the Un Certain Regard section in competition at the 75th Cannes Film Festival on 18 May 2022, and was released in theaters in France by Gaumont on 4 January 2023, and in Senegal by Pathé BC Afrique on 6 January 2023.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Father_%26_Soldier",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Father%20%26%20Soldier",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Father%20%26%20Soldier"
+                    },
+        "api_endpoint":  "/api.php?id=15"
+    },
+    {
+        "id":  16,
+        "title":  "Mat Kilau",
+        "wiki_title":  "Mat Kilau (film)",
+        "year":  2022,
+        "genre":  "War",
+        "subgenre":  "Historical War Action",
+        "country":  "Malaysia",
+        "synopsis":  "Mat Kilau: The Rise of a Warrior (Malay: Mat Kilau: Kebangkitan Pahlawan) is a 2022 Malaysian  epic biographical action drama film that is inspired by historical events directed by Syamsul Yusof, starring Adi Putra as Mat Kilau bin Imam Rasu, a Malay warrior who fought the British colonialists during the Pahang Uprising in Pahang, British Malaya before independence. The film features Beto Kusyairy, Fattah Amin, Yayan Ruhian, Geoff Andre Feyaerts and Johan As\u0027ari in supporting roles.\nThe film is set in 1892 when Pahang was under British colonial rule.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Mat_Kilau_(film)",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Mat%20Kilau",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Mat%20Kilau"
+                    },
+        "api_endpoint":  "/api.php?id=16"
+    },
+    {
+        "id":  17,
+        "title":  "Medieval",
+        "wiki_title":  "Medieval (film)",
+        "year":  2022,
+        "genre":  "War",
+        "subgenre":  "Historical Action War",
+        "country":  "Czech Republic",
+        "synopsis":  "Medieval (Jan Žižka or Warrior of God) is a 2022 English-language Czech historical drama film directed by Petr Jákl. It is about the life of Jan Žižka, a Bohemian military commander who never lost a battle. The film is set prior to the Hussite Wars (1419–1434), when Žižka was young.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Medieval_(film)",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Medieval",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Medieval"
+                    },
+        "api_endpoint":  "/api.php?id=17"
+    },
+    {
+        "id":  18,
+        "title":  "Guy Ritchie\u0027s The Covenant",
+        "wiki_title":  "Guy Ritchie\u0027s The Covenant",
+        "year":  2023,
+        "genre":  "War",
+        "subgenre":  "Modern War Thriller",
+        "country":  "United States / United Kingdom",
+        "synopsis":  "Guy Ritchie\u0027s The Covenant (or simply The Covenant) is a 2023 American action drama film produced and directed by Guy Ritchie and co-written with Marn Davies and Ivan Atkinson. The film stars Jake Gyllenhaal and Dar Salim. Its plot follows John Kinley, a U.S. Army Green Beret Master Sergeant sent home after surviving a Taliban ambush and a harrowing trek to safety, and his subsequent journey to rescue Ahmed, his Afghan interpreter, to whom John feels indebted for saving his life.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Guy_Ritchie%27s_The_Covenant",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Guy%20Ritchie\u0027s%20The%20Covenant",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Guy%20Ritchie\u0027s%20The%20Covenant"
+                    },
+        "api_endpoint":  "/api.php?id=18"
+    },
+    {
+        "id":  19,
+        "title":  "Oppenheimer",
+        "wiki_title":  "Oppenheimer (film)",
+        "year":  2023,
+        "genre":  "War",
+        "subgenre":  "Biographical WWII Drama",
+        "country":  "United States / United Kingdom",
+        "synopsis":  "Oppenheimer is a 2023 epic biographical drama film written, co-produced, and directed by Christopher Nolan. It follows the life of J. Robert Oppenheimer, the American theoretical physicist who led the development of the first nuclear weapons during World War II. Based on the 2005 biography American Prometheus by Kai Bird and Martin J. Sherwin, the film dramatizes Oppenheimer\u0027s studies, his direction of the Los Alamos Laboratory and his 1954 security hearing. Cillian Murphy stars as Oppenheimer, alongside an ensemble supporting cast that includes Emily Blunt, Matt Damon, Robert Downey Jr., Florence Pugh, Josh Hartnett, Casey Affleck, Rami Malek, and Kenneth Branagh.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Oppenheimer_(film)",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Oppenheimer",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Oppenheimer"
+                    },
+        "api_endpoint":  "/api.php?id=19"
+    },
+    {
+        "id":  20,
+        "title":  "Napoleon",
+        "wiki_title":  "Napoleon (2023 film)",
+        "year":  2023,
+        "genre":  "War",
+        "subgenre":  "Epic Historical War",
+        "country":  "United States / United Kingdom",
+        "synopsis":  "Napoleon is a 2023 epic historical war film directed and co-produced by Ridley Scott from a screenplay by David Scarpa. Based on the life of Napoleon and primarily depicting his rise to power, as well as his relationship with his wife, Joséphine, it stars Joaquin Phoenix as Napoleon and Vanessa Kirby as Joséphine.\nIn October 2020, Scott announced Napoleon as his next project.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Napoleon_(2023_film)",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Napoleon",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Napoleon"
+                    },
+        "api_endpoint":  "/api.php?id=20"
+    },
+    {
+        "id":  21,
+        "title":  "Blood \u0026 Gold",
+        "wiki_title":  "Blood \u0026 Gold",
+        "year":  2023,
+        "genre":  "War",
+        "subgenre":  "World War II Action",
+        "country":  "Germany",
+        "synopsis":  "Blood \u0026 Gold is a 2023 film released in Germany on April 21, 2023, at the Fantasy Filmfest, and worldwide on May 26, 2023, on Netflix.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Blood_%26_Gold",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Blood%20%26%20Gold",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Blood%20%26%20Gold"
+                    },
+        "api_endpoint":  "/api.php?id=21"
+    },
+    {
+        "id":  22,
+        "title":  "Ambush",
+        "wiki_title":  "Ambush (2023 film)",
+        "year":  2023,
+        "genre":  "War",
+        "subgenre":  "Vietnam War Action",
+        "country":  "United States",
+        "synopsis":  "Ambush is a 2023 American action war film produced and directed by Mark Earl Burman and written by Burman, Michael McClung, Johnny Lozano, and Dillon Slack. It stars Jonathan Rhys Meyers, Connor Paolo, and Aaron Eckhart.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Ambush_(2023_film)",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Ambush",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Ambush"
+                    },
+        "api_endpoint":  "/api.php?id=22"
+    },
+    {
+        "id":  23,
+        "title":  "The Last Men",
+        "wiki_title":  "The Last Men",
+        "year":  2023,
+        "genre":  "War",
+        "subgenre":  "World War II Drama",
+        "country":  "France",
+        "synopsis":  "The Last Men is a 2023 French World War II historical drama film set in French Indochina in 1945 where a group of French soldiers struggled to survive in the jungle after being defeated by the Japanese army. The film was produced by Jacques Perrin who serves as narrator of the film it would be last film during his lifetime before his death.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/The_Last_Men",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=The%20Last%20Men",
+                        "imdb_search":  "https://www.imdb.com/find/?q=The%20Last%20Men"
+                    },
+        "api_endpoint":  "/api.php?id=23"
+    },
+    {
+        "id":  24,
+        "title":  "Noryang: Deadly Sea",
+        "wiki_title":  "Noryang: Deadly Sea",
+        "year":  2023,
+        "genre":  "War",
+        "subgenre":  "Naval Historical War",
+        "country":  "South Korea",
+        "synopsis":  "Noryang: Deadly Sea (Korean: 노량: 죽음의 바다; lit. \u0027Noryang: The Sea of Death\u0027) is a 2023 South Korean historical war action film directed by Kim Han-min. The sequel to 2022\u0027s Hansan: Rising Dragon, the film is the third and final installment in the Yi Sun-sin trilogy.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Noryang:_Deadly_Sea",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Noryang%3A%20Deadly%20Sea",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Noryang%3A%20Deadly%20Sea"
+                    },
+        "api_endpoint":  "/api.php?id=24"
+    },
+    {
+        "id":  25,
+        "title":  "The Arctic Convoy",
+        "wiki_title":  "The Arctic Convoy",
+        "year":  2023,
+        "genre":  "War",
+        "subgenre":  "World War II Naval Drama",
+        "country":  "Norway",
+        "synopsis":  "The Arctic Convoy (original title: Konvoi) is a 2023 Norwegian war drama film directed by Henrik Martin Dahlsbakken.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/The_Arctic_Convoy",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=The%20Arctic%20Convoy",
+                        "imdb_search":  "https://www.imdb.com/find/?q=The%20Arctic%20Convoy"
+                    },
+        "api_endpoint":  "/api.php?id=25"
+    },
+    {
+        "id":  26,
+        "title":  "Lee",
+        "wiki_title":  "Lee (2023 film)",
+        "year":  2023,
+        "genre":  "War",
+        "subgenre":  "Biographical WWII Drama",
+        "country":  "United Kingdom",
+        "synopsis":  "Lee is a 2023 British biographical war drama film directed by Ellen Kuras in her feature directorial debut, from a screenplay by Liz Hannah, John Collee and Marion Hume, and story from Hume, Collee and Lem Dobbs, adapted from the 1985 biography The Lives of Lee Miller by Antony Penrose. It stars Kate Winslet as WWII journalist Lee Miller. The cast includes Marion Cotillard, Andrea Riseborough, Andy Samberg, Noémie Merlant, Josh O\u0027Connor and Alexander Skarsgård in supporting roles.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Lee_(2023_film)",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Lee",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Lee"
+                    },
+        "api_endpoint":  "/api.php?id=26"
+    },
+    {
+        "id":  27,
+        "title":  "Civil War",
+        "wiki_title":  "Civil War (film)",
+        "year":  2024,
+        "genre":  "War",
+        "subgenre":  "Dystopian War Thriller",
+        "country":  "United States / United Kingdom",
+        "synopsis":  "Civil War is a 2024 dystopian war-thriller film written and directed by Alex Garland, and starring Kirsten Dunst, Wagner Moura, Cailee Spaeny, Stephen McKinley Henderson, Sonoya Mizuno, and Nick Offerman. Set during a second American civil war fought between a despotic federal government and secessionist movements, the plot follows a group of war journalists traveling from New York City to Washington, D.C., to interview the president of the United States before rebels take the capital city. Principal photography began in Atlanta, Georgia, in 2022, with production moving to London later in the year.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Civil_War_(film)",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Civil%20War",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Civil%20War"
+                    },
+        "api_endpoint":  "/api.php?id=27"
+    },
+    {
+        "id":  28,
+        "title":  "The Ministry of Ungentlemanly Warfare",
+        "wiki_title":  "The Ministry of Ungentlemanly Warfare",
+        "year":  2024,
+        "genre":  "War",
+        "subgenre":  "World War II Action Comedy",
+        "country":  "United States / United Kingdom",
+        "synopsis":  "The Ministry of Ungentlemanly Warfare is a 2024 war film directed, co-written and produced by Guy Ritchie, and starring Henry Cavill, Eiza González, Alan Ritchson, Henry Golding and Alex Pettyfer. Based on the 2014 book Churchill\u0027s Secret Warriors: The Explosive True Story of the Special Forces Desperadoes of WWII by Damien Lewis, the film portrays a heavily fictionalised version of the role played by Winston Churchill\u0027s Special Operations Executive in Operation Postmaster.\nThe Ministry of Ungentlemanly Warfare had its premiere on April 13, 2024, in New York, and was released in the United States on April 19, 2024 by Lionsgate.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/The_Ministry_of_Ungentlemanly_Warfare",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=The%20Ministry%20of%20Ungentlemanly%20Warfare",
+                        "imdb_search":  "https://www.imdb.com/find/?q=The%20Ministry%20of%20Ungentlemanly%20Warfare"
+                    },
+        "api_endpoint":  "/api.php?id=28"
+    },
+    {
+        "id":  29,
+        "title":  "Blitz",
+        "wiki_title":  "Blitz (2024 film)",
+        "year":  2024,
+        "genre":  "War",
+        "subgenre":  "World War II Historical Drama",
+        "country":  "United Kingdom / United States",
+        "synopsis":  "Blitz  is a 2024 historical war drama film about WWII written, produced and directed by Steve McQueen. The film stars Saoirse Ronan and Elliott Heffernan (in his film debut), supported by Harris Dickinson, Benjamin Clementine, Kathy Burke, Paul Weller, and Stephen Graham.\nBlitz had its world premiere as the opening film at the BFI London Film Festival on 9 October 2024, and was released in selected cinemas in the United Kingdom and United States on 1 November 2024, followed by a streaming release on Apple TV+ on 22 November 2024.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Blitz_(2024_film)",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Blitz",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Blitz"
+                    },
+        "api_endpoint":  "/api.php?id=29"
+    },
+    {
+        "id":  30,
+        "title":  "Amaran",
+        "wiki_title":  "Amaran (2024 film)",
+        "year":  2024,
+        "genre":  "War",
+        "subgenre":  "Biographical War Action",
+        "country":  "India",
+        "synopsis":  "Amaran (transl. The Immortal) is a 2024 Indian Tamil language biographical action war film written and directed by Rajkumar Periasamy and produced by Raaj Kamal Films International, together with Turmeric Media and Sony Pictures Films India. The film stars Sivakarthikeyan as Major Mukund Varadarajan and Sai Pallavi as Mukund\u0027s wife Indhu Rebecca Varghese. It is an adaptation of the book India\u0027s Most Fearless: True Stories of Modern Military Heroes by Shiv Aroor and Rahul Singh, which consists of a chapter on Mukund.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Amaran_(2024_film)",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Amaran",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Amaran"
+                    },
+        "api_endpoint":  "/api.php?id=30"
+    },
+    {
+        "id":  31,
+        "title":  "Battlefield",
+        "wiki_title":  "Battlefield (2024 film)",
+        "year":  2024,
+        "genre":  "War",
+        "subgenre":  "World War I Drama",
+        "country":  "Italy",
+        "synopsis":  "Battlefield (Italian: Campo di battaglia) is a 2024 Italian war drama film directed by Gianni Amelio, written by Amelio and Alberto Taraglio, and starring Alessandro Borghi as a World War I-era doctor in Northern Italy.\nThe film premiered at the 81st Venice International Film Festival, where it competed for the Golden Lion, and was released in Italy by 01 Distribution on 5 September 2024.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Battlefield_(2024_film)",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Battlefield",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Battlefield"
+                    },
+        "api_endpoint":  "/api.php?id=31"
+    },
+    {
+        "id":  32,
+        "title":  "Before Dawn",
+        "wiki_title":  "Before Dawn (2024 film)",
+        "year":  2024,
+        "genre":  "War",
+        "subgenre":  "World War I Drama",
+        "country":  "Australia",
+        "synopsis":  "Before Dawn is an Australian historical fiction dramatic war film. Directed by Jordon Prince-Wright from a screenplay by Jarrad Russell, it released in the United States on July 19, 2024 after first premiering in Australia on April 4, 2024.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Before_Dawn_(2024_film)",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Before%20Dawn",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Before%20Dawn"
+                    },
+        "api_endpoint":  "/api.php?id=32"
+    },
+    {
+        "id":  33,
+        "title":  "The Six Triple Eight",
+        "wiki_title":  "The Six Triple Eight",
+        "year":  2024,
+        "genre":  "War",
+        "subgenre":  "World War II Drama",
+        "country":  "United States",
+        "synopsis":  "The Six Triple Eight is a 2024 American war drama film written and directed by Tyler Perry on the 6888th Central Postal Directory Battalion, an all-black, all-female battalion, in World War II. It is based on the article \"Fighting a Two-Front War\" by Kevin M. Hymel. The film\u0027s ensemble cast includes Kerry Washington, Ebony Obsidian, Milauna Jackson, Shanice Shantay, Sarah Jeffery, Pepi Sonuga, Gregg Sulkin, Susan Sarandon, Dean Norris, Sam Waterston, Kylie Jefferson, Moriah Brown, and Oprah Winfrey.\nThe Six Triple Eight had a limited theatrical release on December 6, 2024, then began airing on Netflix on December 20.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/The_Six_Triple_Eight",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=The%20Six%20Triple%20Eight",
+                        "imdb_search":  "https://www.imdb.com/find/?q=The%20Six%20Triple%20Eight"
+                    },
+        "api_endpoint":  "/api.php?id=33"
+    },
+    {
+        "id":  34,
+        "title":  "Number 24",
+        "wiki_title":  "Number 24 (film)",
+        "year":  2024,
+        "genre":  "War",
+        "subgenre":  "World War II Biographical Drama",
+        "country":  "Norway",
+        "synopsis":  "Number 24, also spelled Nr 24, is a 2024 Norwegian biographical feature film about the Norwegian resistance fighter Gunnar Sønsteby during World War II. The film is directed by John Andreas Andersen and produced by Motion Blur. It premiered in Norway on 30 October 2024.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Number_24_(film)",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Number%2024",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Number%2024"
+                    },
+        "api_endpoint":  "/api.php?id=34"
+    },
+    {
+        "id":  35,
+        "title":  "Warfare",
+        "wiki_title":  "Warfare (film)",
+        "year":  2025,
+        "genre":  "War",
+        "subgenre":  "Modern Iraq War Action",
+        "country":  "United States / United Kingdom",
+        "synopsis":  "Warfare is a 2025 war film written and directed by Ray Mendoza (in his directorial debut) and Alex Garland. Based on Mendoza\u0027s experiences during the Iraq War as a U.S. Navy SEAL, the film depicts an encounter on 19 November 2006 after the Battle of Ramadi. The script is drawn from the testimonies of the platoon members and is presented in real time.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Warfare_(film)",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Warfare",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Warfare"
+                    },
+        "api_endpoint":  "/api.php?id=35"
+    },
+    {
+        "id":  36,
+        "title":  "Prisoner of War",
+        "wiki_title":  "Prisoner of War (2025 film)",
+        "year":  2025,
+        "genre":  "War",
+        "subgenre":  "World War II Action",
+        "country":  "United States / Philippines",
+        "synopsis":  "Prisoner of War (formerly titled Death March) is a 2025  martial arts war film directed by Louis Mandylor and written by Marc Clebanoff, based on a story by Scott Adkins. The film features Adkins alongside Peter Shinkoda, Donald Cerrone, Michael Copon, and Gabbi Garcia. Produced by Odyssey Motion Pictures and distributed by Well Go USA Entertainment, it combines martial arts action with a World War II prisoner-of-war narrative.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Prisoner_of_War_(2025_film)",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Prisoner%20of%20War",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Prisoner%20of%20War"
+                    },
+        "api_endpoint":  "/api.php?id=36"
+    },
+    {
+        "id":  37,
+        "title":  "Sisu: Road to Revenge",
+        "wiki_title":  "Sisu: Road to Revenge",
+        "year":  2025,
+        "genre":  "War",
+        "subgenre":  "World War II Action",
+        "country":  "Finland",
+        "synopsis":  "Sisu: Road to Revenge (Finnish: Sisu 2; stylized as SI2U) is a 2025 action film written and directed by Jalmari Helander. It is the sequel to Sisu (2022). Jorma Tommila reprises his role as Aatami Korpi.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Sisu:_Road_to_Revenge",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Sisu%3A%20Road%20to%20Revenge",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Sisu%3A%20Road%20to%20Revenge"
+                    },
+        "api_endpoint":  "/api.php?id=37"
+    },
+    {
+        "id":  38,
+        "title":  "120 Bahadur",
+        "wiki_title":  "120 Bahadur",
+        "year":  2025,
+        "genre":  "War",
+        "subgenre":  "Historical War Drama",
+        "country":  "India",
+        "synopsis":  "120 Bahadur (transl. 120 Bravehearts) is a 2025 Indian Hindi-language historical war film directed by Razneesh ‘Razy’ Ghai and produced by Excel Entertainment and Trigger Happy Studios. The film stars Farhan Akhtar as Major Shaitan Singh and Raashii Khanna in a Special appearance as Shugan Kanwar, the wife of Shaitan Singh. The film recounts the Battle of Rezang La, considered one of the major events of the Sino-Indian War and fought on 18 November 1962, when 120 soldiers of the Charlie Company, 13 Kumaon Regiment, made up of Ahirs, defended their post against a 3000-strong Chinese Army contingent, inflicting on them over 1300 casualties.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/120_Bahadur",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=120%20Bahadur",
+                        "imdb_search":  "https://www.imdb.com/find/?q=120%20Bahadur"
+                    },
+        "api_endpoint":  "/api.php?id=38"
+    },
+    {
+        "id":  39,
+        "title":  "Nuremberg",
+        "wiki_title":  "Nuremberg (2025 film)",
+        "year":  2025,
+        "genre":  "War",
+        "subgenre":  "Historical Post-WWII Drama",
+        "country":  "United States",
+        "synopsis":  "Nuremberg is a 2025 American psychological thriller historical drama film written, co-produced, and directed by James Vanderbilt. Based on the 2013 book The Nazi and the Psychiatrist by Jack El-Hai, the film follows U.S. Army psychiatrist Douglas Kelley (Rami Malek) seeking to investigate the personalities and monitor the mental status of Hermann Göring (Russell Crowe) and other high-ranking Nazis in preparation for and during the Nuremberg trials. Leo Woodall, John Slattery, Mark O\u0027Brien, Colin Hanks, Wrenn Schmidt, Lydia Peckham, Richard E. Grant, and Michael Shannon have supporting roles in the film.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Nuremberg_(2025_film)",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Nuremberg",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Nuremberg"
+                    },
+        "api_endpoint":  "/api.php?id=39"
+    },
+    {
+        "id":  40,
+        "title":  "Sky Force",
+        "wiki_title":  "Sky Force (film)",
+        "year":  2025,
+        "genre":  "War",
+        "subgenre":  "Aerial War Action",
+        "country":  "India",
+        "synopsis":  "Sky Force is a 2025 Indian Hindi-language war drama film centred around India\u0027s first airstrike at the Sargodha airbase of Pakistan in the Indo-Pakistani air war of 1965. The film stars Akshay Kumar, Nimrat Kaur, debutant Veer Pahariya, and Sara Ali Khan. Directed by debutants Sandeep Kewlani and Abhishek Anil Kapur, and produced by Maddock Films and Jio Studios, it is written by Kewlani, Aamil Keeyan Khan, Carl Austin and Niren Bhatt.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Sky_Force_(film)",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Sky%20Force",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Sky%20Force"
+                    },
+        "api_endpoint":  "/api.php?id=40"
+    },
+    {
+        "id":  41,
+        "title":  "Operation Hadal",
+        "wiki_title":  "Operation Hadal",
+        "year":  2025,
+        "genre":  "War",
+        "subgenre":  "Modern Naval Action War",
+        "country":  "China",
+        "synopsis":  "Operation Hadal or Operation Leviathan (simplified Chinese: 蛟龙行动; traditional Chinese: 蛟龍行動; pinyin: Jiāolóng Xíngdòng; lit. \u0027Operation Jiaolong\u0027) is a 2025 action war film. It is a follow-up to the 2018 film Operation Red Sea.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Operation_Hadal",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Operation%20Hadal",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Operation%20Hadal"
+                    },
+        "api_endpoint":  "/api.php?id=41"
+    },
+    {
+        "id":  42,
+        "title":  "Chhaava",
+        "wiki_title":  "Chhaava",
+        "year":  2025,
+        "genre":  "War",
+        "subgenre":  "Historical War Action",
+        "country":  "India",
+        "synopsis":  "Chhaava (transl. Lion cub) is a 2025 Indian Hindi-language epic historical action film based on the life of Sambhaji, the second ruler of the Maratha Empire, who is played by Vicky Kaushal. An adaptation of the Marathi novel Chhava by Shivaji Sawant, it is directed by Laxman Utekar and produced by Dinesh Vijan under Maddock Films. The cast also includes Akshaye Khanna and Rashmika Mandanna.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Chhaava",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Chhaava",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Chhaava"
+                    },
+        "api_endpoint":  "/api.php?id=42"
+    },
+    {
+        "id":  43,
+        "title":  "Pressure",
+        "wiki_title":  "Pressure (2026 film)",
+        "year":  2026,
+        "genre":  "War",
+        "subgenre":  "World War II Biographical Drama",
+        "country":  "United Kingdom",
+        "synopsis":  "Pressure is a 2026 war drama film directed and edited by Anthony Maras and written by Maras and David Haig, based on Haig\u0027s 2014 stage play. The film stars Andrew Scott as meteorologist James Stagg and Brendan Fraser as Dwight D. Eisenhower as the pair work to plan the Normandy landings during World War II, alongside Kerry Condon, Chris Messina, and Damian Lewis.\nThe film was released in the United States on 29 May 2026 and in the United Kingdom on 11 September 2026.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Pressure_(2026_film)",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Pressure",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Pressure"
+                    },
+        "api_endpoint":  "/api.php?id=43"
+    },
+    {
+        "id":  44,
+        "title":  "War Machine",
+        "wiki_title":  "War Machine (2026 film)",
+        "year":  2026,
+        "genre":  "War",
+        "subgenre":  "Sci-Fi Military Action",
+        "country":  "United States",
+        "synopsis":  "War Machine is a 2026 military science fiction action film directed, co-produced, and co-written by Patrick Hughes. It stars Alan Ritchson, Dennis Quaid, Stephan James, Jai Courtney, Esai Morales, Keiynan Lonsdale, and Daniel Webber. In the film, a staff sergeant encounters an otherworldly killing machine while on a grueling training exercise.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/War_Machine_(2026_film)",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=War%20Machine",
+                        "imdb_search":  "https://www.imdb.com/find/?q=War%20Machine"
+                    },
+        "api_endpoint":  "/api.php?id=44"
+    },
+    {
+        "id":  45,
+        "title":  "Border 2",
+        "wiki_title":  "Border 2",
+        "year":  2026,
+        "genre":  "War",
+        "subgenre":  "War Action Drama",
+        "country":  "India",
+        "synopsis":  "Border 2 is a 2026 Indian Hindi-language epic war film co-written and directed by Anurag Singh. A sequel to J. P. Dutta\u0027s 1997 film Border, it was produced by Bhushan Kumar, Krishan Kumar, J. P. Dutta, and Nidhi Dutta under the banners of T-Series Films and J. P. Films.\nSet in India–Pakistan war of 1971, the film features the operations of the Indian Armed Forces.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Border_2",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Border%202",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Border%202"
+                    },
+        "api_endpoint":  "/api.php?id=45"
+    },
+    {
+        "id":  46,
+        "title":  "Ikkis",
+        "wiki_title":  "Ikkis",
+        "year":  2026,
+        "genre":  "War",
+        "subgenre":  "Biographical War Drama",
+        "country":  "India",
+        "synopsis":  "Ikkis (transl. Twenty One) is a 2026 Indian Hindi-language biographical war drama film directed and co-written by Sriram Raghavan. It is co-produced by Dinesh Vijan, Binny Padda, Sharada Karki Jalota, and Poonam Shivdasani under Maddock Films. It stars Agastya Nanda, Dharmendra, Asrani, Jaideep Ahlawat and Simar Bhatia.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Ikkis",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Ikkis",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Ikkis"
+                    },
+        "api_endpoint":  "/api.php?id=46"
+    },
+    {
+        "id":  47,
+        "title":  "Young Washington",
+        "wiki_title":  "Young Washington",
+        "year":  2026,
+        "genre":  "War",
+        "subgenre":  "Historical War Drama",
+        "country":  "United States",
+        "synopsis":  "Young Washington is a 2026 American historical war drama film directed, produced, and co-written by Jon Erwin. It is based on the early life of the Founding Father and first president of the United States, George Washington, and focuses on his experiences and command in the French and Indian War between 1753 and 1755. William Franklyn-Miller stars as Washington, with Mary-Louise Parker, Kelsey Grammer, Andy Serkis, and Ben Kingsley in supporting roles.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Young_Washington",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Young%20Washington",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Young%20Washington"
+                    },
+        "api_endpoint":  "/api.php?id=47"
+    },
+    {
+        "id":  48,
+        "title":  "Angels of War",
+        "wiki_title":  "Angels of War (2026 film)",
+        "year":  2026,
+        "genre":  "War",
+        "subgenre":  "War Drama",
+        "country":  "Various",
+        "synopsis":  "Angels of War (Russian: Ангелы Ладоги, lit. \u0027Angels of Ladoga\u0027) is a 2026 Russian war drama film directed by Alexander Kott, it tells the story of the heroic deeds of iceboat sailors during the Siege of Leningrad. In November 1941, the heroes evacuate children across the thin ice of Lake Ladoga. The film stars Tikhon Zhiznevsky, Roman Evdokimov, Viktor Dobronravov, and Kseniya Treyster.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Angels_of_War_(2026_film)",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Angels%20of%20War",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Angels%20of%20War"
+                    },
+        "api_endpoint":  "/api.php?id=48"
+    },
+    {
+        "id":  49,
+        "title":  "Crossing",
+        "wiki_title":  "Crossing (2026 film)",
+        "year":  2026,
+        "genre":  "War",
+        "subgenre":  "War Film",
+        "country":  "Various",
+        "synopsis":  "Crossing (Chinese: 四渡; pinyin: Sì Dù; lit. \u0027Four Crossings of the Chishui River\u0027) is a 2026 Chinese war film directed by Xu Zhanxiong and written by Yi Liu. The film depicts the Battle of Chishui River, a major campaign during the Long March of the Chinese Workers\u0027 and Peasants\u0027 Red Army.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Crossing_(2026_film)",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Crossing",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Crossing"
+                    },
+        "api_endpoint":  "/api.php?id=49"
+    },
+    {
+        "id":  50,
+        "title":  "Atonement",
+        "wiki_title":  "Atonement (2026 film)",
+        "year":  2026,
+        "genre":  "War",
+        "subgenre":  "War Drama",
+        "country":  "Various",
+        "synopsis":  "Atonement is a 2026 American war drama film written, produced and directed by Reed Van Dyk in his directorial debut, inspired by the 2012 New Yorker article \"Atonement\" by Dexter Filkins. It stars Boyd Holbrook, Kenneth Branagh, Gheed and Hiam Abbass.\nThe film had its world premiere at the Directors\u0027 Fortnight section of 2026 Cannes Film Festival on May 15, where it was nominated for the Caméra d\u0027Or.",
+        "poster_url":  null,
+        "sources":  {
+                        "wikipedia":  "https://en.wikipedia.org/wiki/Atonement_(2026_film)",
+                        "tmdb_search":  "https://www.themoviedb.org/search?query=Atonement",
+                        "imdb_search":  "https://www.imdb.com/find/?q=Atonement"
+                    },
+        "api_endpoint":  "/api.php?id=50"
+    }
+]

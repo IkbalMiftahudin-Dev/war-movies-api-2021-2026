@@ -1,0 +1,10 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Clean routes for Apache / XAMPP
+    RewriteRule ^movies/([0-9]+)/?$ api.php?id=$1 [L,QSA]
+    RewriteRule ^movies/?$ api.php [L,QSA]
+    RewriteRule ^endpoints/?$ api.php?action=endpoints [L,QSA]
+    RewriteRule ^sources/?$ api.php?action=sources [L,QSA]
+    RewriteRule ^stats/?$ api.php?action=stats [L,QSA]
+</IfModule>
